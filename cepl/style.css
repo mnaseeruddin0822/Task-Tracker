@@ -33,3 +33,6 @@ tr.rr>:first-child{box-shadow:inset 4px 0 var(--ok)}
 @media(pointer:coarse),(max-width:980px){.fl a,.fl button{min-height:44px;padding-block:11px}}
 @media(max-width:980px){#g-org tr{grid-template-columns:repeat(2,minmax(0,1fr))}#g-org td:last-child{grid-column:1/-1}}
 @media(max-width:600px){.rq .btns button,.rq .btns a.b{flex:1}}
+/* a separate task per person */
+.pt{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 16px;padding-top:14px;border-top:1px solid var(--line)}.pt textarea{min-height:44px;height:68px}.tx{white-space:pre-line}
+@media(max-width:600px){.pt{grid-template-columns:minmax(0,1fr)}}
