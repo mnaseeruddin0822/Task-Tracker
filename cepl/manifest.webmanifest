@@ -6,8 +6,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b0e14",
-  "theme_color": "#0b0e14",
+  "background_color": "#ffffff",
+  "theme_color": "#dfe3e9",
   "icons": [
     {
       "src": "icons/tracker-192.png",
