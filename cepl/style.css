@@ -48,3 +48,5 @@ dialog{border:0;border-radius:20px;padding:24px;box-shadow:0 8px 32px #0004}dial
 nav button[aria-selected=true]{background:var(--bg)!important}
 .list button[aria-pressed=true] .pill{background:var(--bg)}
 @media(max-width:560px){nav button{padding-inline:4px}#acct button{padding-inline:0 12px}}
+/* people who have no login yet */
+#lgbar{border:1.5px solid var(--wt);border-radius:8px;padding:10px 10px 10px 16px;margin-bottom:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}#lgbar:empty{display:none}
